@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Bengkel Tanjoeng Anoem Speed</title>
+    
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body data-spy="scroll" data-target="#mainNav" data-offset="150">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top" id="mainNav">
+        <div class="container-fluid">
+            <a class="navbar-brand font-weight-bold" href="#">
+                <img src="IMG/Turbo.png" alt="Logo Tanjoeng Anoem Speed" height="60" class="d-inline-block align-middle mr-2"> 
+                Tanjoeng Anoem Speed
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="section-hero">
+        <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="IMG/Servis.jpg" class="d-block w-100" alt="Perawatan Rutin Mobil">
+                    <div class="carousel-caption d-none d-md-block bg-dark p-2" data-aos="fade-up" data-aos-duration="1000">
+                        <h5 class="text-white">Akselerasi Maksimal, Keamanan Optimal</h5>
+                        <p class="text-white">Layanan bengkel terbaik untuk performa kendaraan Anda.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="IMG/Mesin3.jpg" class="d-block w-100" alt="Perbaikan Mesin">
+                    <div class="carousel-caption d-none d-md-block bg-dark p-2" data-aos="fade-up" data-aos-duration="1000">
+                        <h5 class="text-white">Spesialis Perbaikan Mesin dan Tuning</h5>
+                        <p class="text-white">Didukung mekanik berpengalaman dan peralatan modern.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="IMG/Sparepart.jpg" class="d-block w-100" alt="Spare Part Original">
+                    <div class="carousel-caption d-none d-md-block bg-dark p-2" data-aos="fade-up" data-aos-duration="1000">
+                        <h5 class="text-white">Jaminan Suku Cadang Asli</h5>
+                        <p class="text-white">Gunakan komponen terbaik untuk mobil kesayangan Anda.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="IMG/Part Rc.png" class="d-block w-100" alt="Spare Part Original">
+                    <div class="carousel-caption d-none d-md-block bg-dark p-2" data-aos="fade-up" data-aos-duration="1000">
+                        <h5 class="text-white">Sparepart Racing Berkualitas</h5>
+                        <p class="text-white">Gunakan komponen terbaik untuk mobil balap kesayangan anda.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-target="#carouselExampleControls" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-target="#carouselExampleControls" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="services" class="section-services py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="zoom-in">
+                <button class="btn btn-outline-secondary rounded-pill px-4">Layanan Utama Kami</button>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <h2 class="h3 font-weight-bold">Perawatan Berkala</h2>
+                    <p class="text-muted">Ganti oli, filter, pengecekan rem, dan tune-up lengkap sesuai standar pabrikan.</p>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <h2 class="h3 font-weight-bold">Perbaikan Mesin</h2>
+                    <p class="text-muted">Diagnosa dengan scanner dan perbaikan menyeluruh untuk masalah mesin, transmisi, dan kelistrikan.</p>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <h2 class="h3 font-weight-bold">Modifikasi & Tuning</h2>
+                    <p class="text-muted">Peningkatan performa mobil untuk harian maupun balap (remap ECU, porting, dll).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-about py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="zoom-in">
+                <button class="btn btn-outline-secondary rounded-pill px-4">Tentang Tanjoeng Anoem Speed</button>
+            </div>
+            <div class="row">
+                <div class="col-12 mb-4 text-center" data-aos="fade-in" data-aos-duration="1500">
+                    <p class="lead">Kami adalah bengkel spesialis yang berfokus pada kecepatan, kualitas, dan kepercayaan. Melayani segala jenis perbaikan dan upgrade performa mobil Anda.</p>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-6 mb-4" data-aos="fade-right">
+                    <h2 class="h3 font-weight-bold">Mengapa Memilih Kami? <i class="fas fa-chart-bar text-primary"></i></h2>
+                    <p>Berdiri sejak tahun 1960, kami berkomitmen memberikan pelayanan prima dengan mekanik yang tersertifikasi dan suku cadang yang terjamin keasliannya. Mobil Anda di tangan yang tepat.</p>
+                    
+                    <div class="card p-3 mt-4 shadow-sm">
+                        <h4 class="h5 mb-3 text-secondary text-center">Statistik Layanan Perbaikan</h4> 
+                        <div id="qualityChart"></div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 mb-4" data-aos="fade-left">
+                    <h2 class="h3 font-weight-bold">Galeri Hasil Tuning <i class="fas fa-car-side text-primary"></i></h2>
+                    <p>Lihat beberapa hasil pekerjaan modifikasi dan tuning performa yang telah kami kerjakan.</p>
+                    <div class="row mt-3">
+                        <div class="col-6 p-1">
+                            <img src="IMG/Hasil2.jpg" class="img-fluid rounded shadow gallery-item" alt="Hasil tuning 1" data-toggle="modal" data-target="#imageModal" data-src="IMG/Hasil2.jpg">
+                        </div>
+                        <div class="col-6 p-1">
+                            <img src="IMG/Hasil1.jpg" class="img-fluid rounded shadow gallery-item" alt="Hasil tuning 2" data-toggle="modal" data-target="#imageModal" data-src="IMG/Hasil1.jpg">
+                        </div>
+                        <div class="col-6 p-1">
+                            <img src="IMG/Mobil.jpg" class="img-fluid rounded shadow gallery-item" alt="Hasil tuning 3" data-toggle="modal" data-target="#imageModal" data-src="IMG/Mobil.jpg">
+                        </div>
+                        <div class="col-6 p-1">
+                            <img src="IMG/Venturer.jpg" class="img-fluid rounded shadow gallery-item" alt="Hasil tuning 4" data-toggle="modal" data-target="#imageModal" data-src="IMG/Venturer.jpg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-contact py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="zoom-in">
+                <button class="btn btn-outline-secondary rounded-pill px-4">Reservasi dan Pertanyaan</button>
+            </div>
+            
+            <form data-aos="fade-up" data-aos-duration="1000">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <input type="text" class="form-control" placeholder="Nama Lengkap">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <input type="email" class="form-control" placeholder="Email / Nomor Telepon">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <textarea class="form-control" rows="4" placeholder="Tuliskan Jenis Mobil, Tahun, dan Keperluan Anda (Service / Perbaikan)"></textarea>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Kirim Pesan/Reservasi</button>
+                    </div>
+                </div>
+            </form>
+            
+            <div class="row mt-5" data-aos="fade-up" data-aos-offset="100"> 
+                <div class="col-12">
+                    <h2 class="h3 font-weight-bold mb-3 text-center">Lokasi Bengkel Kami</h2>
+                    
+                    <div class="embed-responsive embed-responsive-16by9"> 
+                        <iframe class="embed-responsive-item" 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.849422579158!2d110.8166073107983!3d-7.591362877812847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a160d003f2a41%3A0x75fb2b4247987a53!2sTanjoeng%20Anoem%20Speed!5e0!3m2!1sid!2sid!4v1763619176907!5m2!1sid!2sid" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe> 
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="footer text-center py-3">
+        <div class="container">
+            <p class="mb-1">
+            Hubungi kami: <a href="tel:+6285103021358" class="text-dark font-weight-bold">+62 851-0302-1358</a>
+        </p>
+        <p class="mb-2">
+            Alamat: Tanjung anom rt04/rw05 ,Kwarasan ,Grogol ,Sukoharjo 57552
+        </p>
+            <small>© 2025 Tanjoeng Anoem Speed. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="imageModalLabel">Detail Hasil Tuning</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="" class="img-fluid" id="modalImage" alt="Gambar Tuning Diperbesar">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        AOS.init({
+            once: false,
+            offset: 100,
+            duration: 1000,
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            var data = [
+                {
+                    x: ['Tune Up', 'Perbaikan Transmisi', 'Overhaul Mesin', 'Upgrade Mesin & Pengereman','Pasang Aksesoris'],
+                    y: [80, 60, 30, 70, 50], 
+                    type: 'bar',
+                    marker: {
+                        color: ['rgba(0,123,255,0.8)', 'rgba(40,167,69,0.8)', 'rgba(255,193,7,0.8)', 'rgba(220,53,69,0.8)','rgba(255, 182, 193, 0.8)']
+                    },
+                    text: ['80%', '60%', '30%', '70%','50%'],
+                    textposition: 'auto',
+                    hoverinfo: 'x+y'
+                }
+            ];
+
+            var layout = {
+                title: false, 
+                xaxis: {
+                    title: 'Jenis Layanan',
+                    tickangle: -25,
+                    fixedrange: true 
+                },
+                yaxis: {
+                    title: 'Persentase Pengerjaan perbulan', 
+                    range: [0, 100],
+                    fixedrange: true 
+                },
+                margin: {
+                    l: 40, 
+                    r: 10,
+                    b: 100,
+                    t: 10
+                }
+            };
+
+            var config = {
+                responsive: true, 
+                displayModeBar: false 
+            };
+
+            Plotly.newPlot('qualityChart', data, layout, config);
+
+            $('#imageModal').on('show.bs.modal', function (event) {
+                var button = $(event.relatedTarget); 
+                var imageSrc = button.data('src');
+                var modal = $(this);
+                modal.find('#modalImage').attr('src', imageSrc);
+            });
+        });
+    </script>
+</body>
+</html>
